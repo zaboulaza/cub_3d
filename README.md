@@ -16,7 +16,9 @@ A 3D maze explorer in C built on **raycasting**, in the spirit of Wolfenstein 3D
 Runs on Linux with X11. On Debian and Ubuntu:
 
 ```bash
-sudo apt install build-essential libx11-dev libxext-dev
+sudo apt install build-essential libx11-dev libxext-dev libbsd-dev
+git clone --recursive https://github.com/zaboulaza/cub_3d.git
+cd cub_3d
 make
 ./cub3D maps/map.cub
 ```

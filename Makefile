@@ -29,7 +29,7 @@ LIBFT = $(LIBFT_DIR)/libft.a
 INCLUDES = -Iincludes -I$(LIBFT_DIR) -I$(MLX_DIR)
 
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -g3
+CFLAGS = -Wall -Wextra -Werror -std=gnu17 -g3
 
 NAME = cub3D
 OBJS_DIR = obj
@@ -59,7 +59,7 @@ $(LIBFT):
 
 
 $(MLX):
-	@make -sC $(MLX_DIR) >/tmp/minilibx.build.log 2>&1 || { printf "\033[31m[ERROR] Building minilibx failed — see /tmp/minilibx.build.log\033[0m\n"; cat /tmp/minilibx.build.log; false; }
+	@make -sC $(MLX_DIR) CC="gcc -std=gnu17" >/tmp/minilibx.build.log 2>&1 || { printf "\033[31m[ERROR] Building minilibx failed — see /tmp/minilibx.build.log\033[0m\n"; cat /tmp/minilibx.build.log; false; }
 	@printf "\033[32m[OK] minilibx built\033[0m\n"
 
 clean:
