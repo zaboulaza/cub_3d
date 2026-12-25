@@ -1,0 +1,5 @@
+/.build/
+/obj/
+/cub3D
+*.o
+*.a
